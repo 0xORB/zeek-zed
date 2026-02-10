@@ -1,0 +1,4 @@
+name = "Zeek"
+grammar = "zeek"
+path_suffixes = ["zeek"]
+line_comments = ["# "]
