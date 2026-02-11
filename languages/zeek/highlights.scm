@@ -1,10 +1,15 @@
 ;; Language features
 ;; -----------------
 
+(id) @variable
+
 (event (id) @function)
 (hook (id) @function)
 (func (id) @function)
+(expr (id) @function "(")
+(expr (expr "$" (id) @function) "(")
 (type) @type
+(type (id) @type)
 (attr) @attribute
 
 ;; Literals
@@ -88,6 +93,7 @@
  "local"
  "module"
  "next"
+ "option"
  "print"
  "record"
  "redef"
@@ -98,4 +104,18 @@
  "type"
  "when"
  "while"
+ "@deprecated"
+ "@load"
+ "@load-sigs"
+ "@load-plugin"
+ "@unload"
+ "@prefixes"
+ "@if"
+ "@ifdef"
+ "@ifndef"
+ "@endif"
+ "@else"
+ "@pragma"
+ "@DIR"
+ "@FILENAME"
  ] @keyword
